@@ -1,0 +1,16 @@
+{
+    "retailer_id": "sim_retailer_01",
+    "paths": {
+      "landing_zone": "/FileStore/data_pipeline_simulation/landing_zone/",
+      "raw_archive": "/FileStore/data_pipeline_simulation/raw-partner-data-archive/",
+      "platform_exchange": "/FileStore/data_pipeline_simulation/platform-exchange/",
+      "platform_exchange_error": "/FileStore/data_pipeline_simulation/platform-exchange-error/",
+      "operational_data": "/FileStore/data_pipeline_simulation/operational-data/",
+      "data_warehouse": "/FileStore/data_pipeline_simulation/data-warehouse/"
+    },
+    "validation_rules": {
+      "products": {
+        "required_columns": ["item_code", "name", "brand", "primary_product_code"]
+      }
+    }
+  }
